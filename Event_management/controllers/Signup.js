@@ -1,4 +1,4 @@
-const User=require('../Model/signupmodel')
+const User=require('../Model/Signupmodel')
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 
