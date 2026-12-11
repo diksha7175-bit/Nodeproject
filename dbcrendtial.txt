@@ -1,0 +1,3 @@
+EzNj1wfGUerIdXiO
+diksha7175_db_user
+mongodb+srv://<db_username>:EzNj1wfGUerIdXiO@cluster0.3ucafrs.mongodb.net/
